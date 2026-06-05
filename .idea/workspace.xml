@@ -4,15 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="669b0f9e-c3cb-4038-aa50-c5757f524dd4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/JPAxHibernateEvaluation" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JPAxHibernateEvaluationex2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JPAxHibernateEvaluationex3" afterDir="false" />
-    </list>
+    <list default="true" id="669b0f9e-c3cb-4038-aa50-c5757f524dd4" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -26,7 +29,7 @@
 }]]></component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
-    "url": "https://github.com/Aouaq/JPAxHibernateEvaluation.git",
+    "url": "https://github.com/Aouaq/jpahibernateeval.git",
     "accountId": "064853cb-c04a-4aed-b5c0-631dfee75956"
   }
 }]]></component>
@@ -43,6 +46,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/XPS/IdeaProjects/eval",
     "onboarding.tips.debug.path": "C:/Users/XPS/IdeaProjects/eval/src/main/java/ma/projet/Main.java"
   }
 }]]></component>
@@ -61,7 +65,7 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/ma/projet/Main.java</url>
+          <url>file://$PROJECT_DIR$/JPAxHibernateEvaluation/src/main/java/ma/projet/Main.java</url>
           <line>13</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
